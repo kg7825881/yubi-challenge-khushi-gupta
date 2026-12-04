@@ -1,8 +1,12 @@
 **Submission Header:** Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
-**Candidate Name:** <FULL NAME>
-**Institution & Roll Identifier:** <COLLEGE NAME> | <ROLL NUMBER>
-**GitHub Repository Link:** <URL>
-**Target Commit Hash:** <SHA>
+
+**Candidate Name:** Khushi Gupta
+
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BAI10579
+
+**GitHub Repository Link:** https://github.com/kg7825881/yubi-challenge-khushi-gupta
+
+**Target Commit Hash:** 22585317644a0cc25dd499bf3b571d96c5b24c7a
 
 ### 1. Problem Definition
 Most Indian corporate bonds trade a few times a year; many never do. Goal: infer fair value without a current market and say **how wrong it might be**, with coverage that holds out-of-sample and through regime breaks.
