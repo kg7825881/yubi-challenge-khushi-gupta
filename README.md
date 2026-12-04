@@ -1,4 +1,4 @@
-# Illiquid Bond Valuation & Uncertainty Calibration (Yubi Problem 2)
+# Illiquid Bond Valuation & Uncertainty Calibration
 
 Prices fixed-income instruments that rarely or never trade, and attaches **distribution-free,
 empirically verified confidence intervals** to every price. Coverage holds out-of-sample and
